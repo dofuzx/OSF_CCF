@@ -68,7 +68,6 @@ The data inventory is provided in `Document/data_inventory.csv`, covering public
 ## Versions and DOI
 
 - https://doi.org/10.5281/zenodo.24459024
-
 ## Registration Status
 
 Analyses Completed. Completed Date：2026-12-02
