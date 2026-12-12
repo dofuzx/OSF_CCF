@@ -1,0 +1,6 @@
+species,feature,primary8_beta,primary8_q,primary8_n_pos_acc,primary8_n_concordant_acc,primary8_k,sens9_beta,sens9_q,sens9_n_pos_strata,arch_beta,arch_q,arch_n_pos
+Parvimonas micra,Parvimonas micra [ref_mOTU_v2_1145],1.52941,1.72783e-27,7,7,7,1.52941,1.72783e-27,8,1.52941,1.72435e-27,8
+Gemella morbillorum,Gemella morbillorum [ref_mOTU_v2_4513],1.26863,1.01453e-25,8,8,8,1.26863,1.01453e-25,9,1.26863,1.01249e-25,9
+Fusobacterium nucleatum s. animalis,Fusobacterium nucleatum s. animalis [ref_mOTU_v2_0776],1.02471,9.12012e-20,7,7,7,1.02471,9.12012e-20,8,1.02471,9.10177e-20,8
+Peptostreptococcus stomatis,Peptostreptococcus stomatis [ref_mOTU_v2_4614],1.17036,2.66503e-18,7,7,7,1.17036,2.66503e-18,7,1.17036,2.65967e-18,7
+Clostridium symbiosum,Clostridium symbiosum [ref_mOTU_v2_1475],1.14838,6.69744e-11,7,7,7,1.14838,6.69744e-11,8,1.14838,6.68397e-11,8

@@ -1,0 +1,41 @@
+{
+  "rds_path": "D:/AIwork/OSF/mSystems/P1_P8_supplement_20261207/P1/_rebuild/M2b_reduced_harmony.rds",
+  "rds_md5": "ebc8367b1bcd2c5f0907d6bbc8904205",
+  "n_cells": 113175,
+  "datasets": ["GSE132465", "GSE144735", "GSE146771", "GSE178341", "GSE192935", "GSE231559", "GSE245552"],
+  "n_datasets": 7,
+  "reductions": ["pca", "harmony", "umap"],
+  "emb_dims": {
+    "post": 30,
+    "pre": 30
+  },
+  "protocol": {
+    "source": "e$\re\b; F:/.../00_experiment/02_code/M2b_run.R g,, 45-58 h!\f",
+    "sampling": "e\u0005(e1",
+    "k0_rule": "k0 = min(table(batch))o<\bf\n=f 7e\u0010\u000eo<\t",
+    "kbet_pkg_version": "0.99.6",
+    "kbet_defaults": {
+      "do.pca": true,
+      "dim.pca": 50,
+      "heuristic": true,
+      "n_repeat": 100,
+      "alpha": 0.05,
+      "adapt": true,
+      "testSize": 0.1
+    },
+    "seed": 20261122,
+    "n_repeat_local": 20,
+    "aggregation_convention": {
+      "archived": "mean(summary$kBET.observed) = mean + d8\td8*e\b\u0006d=\rf\u00150g\u001a\u0004g.\u0017f\u001c/e93e\u001d\u0007o<\be=\u0012f!# M2b_run.R e\u000f#e>\u0004o<\t",
+      "standard": "summary['mean','kBET.observed'] = g\u001c\u001ff-#g\u001a\u0004e93e\u001d\u0007f\u000b\u0012g;\u001dg\u000e\u0007",
+      "measured_bias": "e\u0010\bf\b\u0010f\u00150f\r.e.\u001ef5\u000bd8$e\u000f#e>\u0004e\u0001\u000fe7. +0.1% ~ +1.4%o<\fd8\rh63d;%h'#i\u0007\ne=\u0012f!# 0.6311"
+    },
+    "lodo": "i"
+  },
+  "archived_reference": {
+    "source": "03_outputs/M2_scrna/M2b_summary.csv kbet_mean",
+    "value": 0.6311,
+    "note": "e=\u0012f!#d;\u0005d:'e\u0007: post-Harmony e\r\u0015e"
+  },
+  "timestamp": "2026-12-09 07:02:03"
+}

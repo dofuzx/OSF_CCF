@@ -1,0 +1,6 @@
+species,feature,arch_n_pos,local_n_pos,match,n_acc_positive,accs,n_strata_negative,n_strata_negative
+Parvimonas micra,Parvimonas micra [ref_mOTU_v2_1145],8,8,OK,7,FengQ_2015;ThomasAM_2019;VogtmannE_2016;WirbelJ_2018;YachidaS_2019;YuJ_2015;ZellerG_2014,0,0
+Gemella morbillorum,Gemella morbillorum [ref_mOTU_v2_4513],9,9,OK,8,FengQ_2015;HanniganGD_2017;ThomasAM_2019;VogtmannE_2016;WirbelJ_2018;YachidaS_2019;YuJ_2015;ZellerG_2014,0,0
+Clostridium symbiosum,Clostridium symbiosum [ref_mOTU_v2_1475],8,8,OK,7,FengQ_2015;ThomasAM_2019;VogtmannE_2016;WirbelJ_2018;YachidaS_2019;YuJ_2015;ZellerG_2014,0,0
+Peptostreptococcus stomatis,Peptostreptococcus stomatis [ref_mOTU_v2_4614],7,7,OK,7,FengQ_2015;ThomasAM_2019;VogtmannE_2016;WirbelJ_2018;YachidaS_2019;YuJ_2015;ZellerG_2014,0,0
+Fusobacterium nucleatum s. animalis,Fusobacterium nucleatum s. animalis [ref_mOTU_v2_0776],8,8,OK,7,FengQ_2015;ThomasAM_2019;VogtmannE_2016;WirbelJ_2018;YachidaS_2019;YuJ_2015;ZellerG_2014,0,0

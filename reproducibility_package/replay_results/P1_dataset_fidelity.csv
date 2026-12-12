@@ -1,0 +1,8 @@
+dataset,status,arch_pre,reb_pre,d_pre,pct_pre,arch_qc,reb_qc,d_qc,pct_qc,arch_dbl,reb_dbl,d_dbl,pct_dbl,arch_my,reb_my,d_my,pct_my,arch_source,reb_source,src_file
+GSE178341,OK,370115,370115,0,0,252726,252726,0,0,242423,243043,620,0.256,35374,35589,215,0.608,provided,provided,stats_GSE178341.csv
+GSE132465,OK,63689,63689,0,0,63685,63685,0,0,60892,61100,208,0.342,6228,6259,31,0.498,provided,provided,GSE132465_qc_summary.csv
+GSE144735,OK,27414,27414,0,0,27407,27407,0,0,26238,26324,86,0.328,2499,2506,7,0.28,provided,provided,GSE144735_qc_summary.csv
+GSE146771,OK,43816,43817,1,0.002,43816,43817,1,0.002,,,,,12625,12625,0,0,provided,provided,GSE146771_qc_summary.csv
+GSE231559,OK,133966,133966,0,0,86853,86853,0,0,80835,81570,735,0.909,13084,13174,90,0.688,marker,marker,GSE231559_qc_summary.csv
+GSE245552,OK,190190,190190,0,0,180038,180038,0,0,167013,168220,1207,0.723,25829,26250,421,1.63,marker,marker,GSE245552_qc_summary.csv
+GSE192935,OK,18008,18008,0,0,17953,17953,0,0,16896,17098,202,1.196,16571,16772,201,1.213,marker,marker,GSE192935_qc_summary.csv

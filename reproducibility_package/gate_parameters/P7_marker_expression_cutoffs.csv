@@ -1,0 +1,8 @@
+dataset,folr2_q90,folr2_merged_q90,pos_cutoff_counts,s100a8_q80,s100a9_q80,fcn1_q80
+GSE132465,0,0,count > 0 (>=2 of 4 markers),3.8272,4.4238,2.1038
+GSE144735,1.327,0,count > 0 (>=2 of 4 markers),4.0955,4.5655,2.7273
+GSE146771,0,0,count > 0 (>=2 of 4 markers),3.4279,3.4226,2.9214
+GSE178341,0,0,count > 0 (>=2 of 4 markers),4.1644,4.3613,2.3177
+GSE192935,0.4744,0,count > 0 (>=2 of 4 markers),3.1542,3.6178,3.1188
+GSE231559,2.0769,0,count > 0 (>=2 of 4 markers),3.3039,3.6775,2.4544
+GSE245552,0,0,count > 0 (>=2 of 4 markers),4.8412,5.0966,0.792

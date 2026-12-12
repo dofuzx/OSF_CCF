@@ -1,0 +1,32 @@
+{
+  "rds_path": "D:/AIwork/OSF/mSystems/P1_P8_supplement_20261207/P1/_rebuild/M2b_reduced_harmony.rds",
+  "rds_md5": "ebc8367b1bcd2c5f0907d6bbc8904205",
+  "n_cells": 113175,
+  "n_datasets": 7,
+  "n_clusters": 23,
+  "subsample_n": 3000,
+  "knn_k": 100,
+  "n_repeat": 20,
+  "seed": 20261122,
+  "lisi_def": "LISI = 1 / sum_b p_b^2 (inverse Simpson); p_b = proportion of batch b among the k nearest neighbours",
+  "graph_A": "kNN graph built within the 3000-cell subsample",
+  "graph_B": "kNN graph built on the full object; values taken for the 3000 sampled cells",
+  "embedding_finiteness": {
+    "reduction": ["pca", "harmony"],
+    "n_cells": [113175, 113175],
+    "n_dims": [30, 30],
+    "n_nonfinite_cells": [0, 0],
+    "n_nonfinite_values": [0, 0],
+    "pct_nonfinite_cells": [0, 0]
+  },
+  "nonfinite_handling": "kNN e\u001b>d;\u0005e;:g+\u000be\u001c(e\u001d\u0010f \u0007e\u0005(f\u001c\ti\u0019\u0010g\u001a\u0004g;\u0006h\u0003\u001ed8\no<\u001bi\u001d\u001ef\u001c\ti\u0019\u0010g;\u0006h\u0003\u001eg\u001a\u0004 LISI h.0d8: NAo<\bd<bf>\u001dg\u0015\u0019g<:e$1h/-d9\to<\to<\u001b g;\u001fh.!i\u0007\u000fg\u0014( na.rm e\u000f#e>\u0004o<\fn_finite d8",
+  "archive_reference": {
+    "source": "05_supplementrun/P1/P1_lisi_pre_post.csv",
+    "note": "archived iLISI median/mean empty; q25/q75 derived from biased subsets (175/3000 pre, 1360/3000 post); README mislabels q25 as median",
+    "iLISI_pre_q25": 1.229,
+    "iLISI_post_q25": 1.9774,
+    "cLISI_pre_median": 1.5611,
+    "cLISI_post_median": 1.371
+  },
+  "timestamp": "2026-12-09 06:56:27"
+}

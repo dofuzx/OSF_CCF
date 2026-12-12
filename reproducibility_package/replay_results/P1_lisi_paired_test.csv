@@ -1,0 +1,5 @@
+metric,n_paired,median_pre,median_post,median_diff,ci95_lo,ci95_hi,frac_increased,wilcox_p
+iLISI(dataset)/graph_idA,3000,1.061797,2.760144,1.438605,1.392627,1.478896,0.891,0
+iLISI(dataset)/graph_idB,3000,1,1.802776,0.745812,0.702059,0.78689,0.875,0
+cLISI(cluster)/graph_idA,3000,2.468526,2.037905,-0.230373,-0.256299,-0.197219,0.3097,5.87998e-101
+cLISI(cluster)/graph_idB,3000,1.174536,1.062248,0,0,0,0.2283,5.61842e-70
