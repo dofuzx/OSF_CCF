@@ -30,19 +30,19 @@ redistributed here.
 
 - V1.3 analysis code: https://github.com/dofuzx/OSF_CCF/tree/V1.3
 - V1.3 DOI: 10.5281/zenodo.24758581 (supersedes V1.2.2, 10.5281/zenodo.24459742)
+- V1.4 analysis code: https://github.com/dofuzx/OSF_CCF/tree/V1.4 (commit e892c73d357bd9b7694d0ae103f414e4b640192e, released 12 December 2026)
+- V1.4 DOI: 10.5281/zenodo.25128646 (published 12 December 2026)
 - Preregistration: 10.17605/OSF.IO/8GYQW
 
-The V1.4 tag/commit and Zenodo DOI must be inserted into the README and the
-manuscript after publication; no placeholder DOI is used here. The manifest
-needs no DOI field.
+The V1.4 tag/commit and Zenodo DOI above are the final values cited in the
+manuscript; no placeholder remains. The manifest needs no DOI field.
 
 ## Completeness note
 
 The manuscript document is intentionally not part of this artifact deposit; the
 deposit contains only reproducible materials (code, scripts, verification
 records, figures, supplementary materials, and archived inputs). The V1.4 Git
-tag/commit and the Zenodo DOI are not yet assigned and are deliberately left
-unfilled rather than replaced with a placeholder; insert them after publication.
-Do not use an older SHA-256 manifest from the journal submission package: it
-references filenames that do not exist in this deposit. Use
-`SHA256_MANIFEST_V1.4.txt` from this directory.
+tag/commit and the Zenodo DOI are assigned and recorded above. Do not use an
+older SHA-256 manifest from the journal submission package: it references
+filenames that do not exist in this deposit. Use `SHA256_MANIFEST_V1.4.txt`
+from this directory.
